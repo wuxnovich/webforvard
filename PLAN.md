@@ -28,13 +28,13 @@
       (wa.me/79251379287, max.ru/u/…)
 - [ ] Заменить заглушки в data/site.json: ссылка на Yandex Forms
       для отзывов, siteUrl (домен)
-- [ ] Заменить demoUrl на публичную ссылку демки Хана: сейчас там
-      локальный путь ../../beauty-demos/dist/khan/index.html
-      (GitHub Pages отдаёт 404)
+- [x] Заменить demoUrl на публичную ссылку демки Хана:
+      https://wuxnovich.github.io/khan-demo/khan/
 - [ ] Заменить 3 отзыва-заглушки с Lorem ipsum на реальные (с именем и городом)
       после согласования
 - [ ] Внешние сигналы: ссылка с Кворка, сообщество ВК, Авито Услуги
-- [ ] Деплой на домен / GitHub Pages: согласовать с человеком
+- [ ] Деплой на домен webforvard.ru: согласовать с человеком
+      (GitHub Pages: https://wuxnovich.github.io/webforvard/ — сделано)
 - [ ] После запуска: добавить сайт в Яндекс Вебмастер и Google Search Console
 
 ## Как отмечать
