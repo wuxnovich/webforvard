@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://yaroslavruzmantv-cmd.github.io/webforvard/sitemap.xml
+Sitemap: https://wuxnovich.github.io/webforvard/sitemap.xml
